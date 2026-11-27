@@ -40,8 +40,8 @@ Backend engineer building distributed systems, full-stack business platforms, an
 
 ## Projects
 
-**[beauty](https://github.com/LiTL0529/beauty)** · `TypeScript` `NestJS` `PostgreSQL` `Redis` `Vue 3`<br>
-Lumina — brand anti-counterfeiting, box-to-item supply-chain traceability (`HMAC-SHA256`), Redis-locked channel ERP, warehouse scan console, and WeChat Mini Program.
+**[Lumina](https://github.com/LiTL0529/Lumina)** · `TypeScript` `NestJS` `PostgreSQL` `Redis` `Vue 3`<br>
+Brand anti-counterfeiting, box-to-item supply-chain traceability (`HMAC-SHA256`), Redis-locked channel ERP, warehouse scan console, and WeChat Mini Program.
 
 **[Auto-response](https://github.com/LiTL0529/Auto-response)** · `Python` `Claude Code` `Qwen` `WeCom`<br>
 WeChat/WeCom-to-Claude-Code autonomous dev pipeline with message batching, Qwen intent routing, HTTPS long-polling local agent, automated branch testing, and mobile approval.
@@ -49,8 +49,8 @@ WeChat/WeCom-to-Claude-Code autonomous dev pipeline with message batching, Qwen 
 **[team9-booking-platform](https://github.com/LiTL0529/team9-booking-platform)** · `Python` `FastAPI` `PostgreSQL` `AWS ECS` `Terraform`<br>
 Multi-merchant booking platform built as five independently scalable microservices with transactional outbox, CQRS read models, idempotent SQS consumers, and Terraform IaC.
 
-**[MCP](https://github.com/LiTL0529/MCP)** · `TypeScript` `MCP` `Supabase` `pgvector`<br>
-JA Insight Hub — Streamable HTTP MCP server for bilingual insight reports and multimodal semantic search (text + vision-described images) with per-user API key RBAC.
+**[JA-Insight-Hub](https://github.com/LiTL0529/JA-Insight-Hub)** · `TypeScript` `MCP` `Supabase` `pgvector`<br>
+Streamable HTTP MCP server for bilingual insight reports and multimodal semantic search (text + vision-described images) with per-user API key RBAC.
 
 **[fuxi](https://github.com/LiTL0529/fuxi)** · `Python` `FastAPI` `asyncio`<br>
 NC Fetcher — lightweight async web utility for parsing dataset scripts, running background NetCDF downloads, tracking job progress, and exporting ZIP archives.
