@@ -6,8 +6,37 @@ Backend engineer building distributed systems, full-stack business platforms, an
 
 ## Experience
 
-**JD.COM** — Backend Development Intern<br>
-`Oct 2026 – Present` · Beijing, China
+<p>
+  <img align="left" src="assets/logos/jd.png" alt="JD.COM" width="52" height="42">
+  <strong>JD.COM</strong> — Backend Development Intern<br>
+  <code>Oct 2026 – Present</code> · Beijing, China
+</p>
+
+<p>
+  <img align="left" src="assets/logos/astar.png" alt="A*STAR" width="52" height="42">
+  <strong>A*STAR</strong> — Software Development Intern<br>
+  <code>Aug 2025 – Feb 2026</code> · Singapore
+</p>
+
+<p>
+  <img align="left" src="assets/logos/dewu.png" alt="Dewu (Poizon)" width="52" height="42">
+  <strong>Dewu (Poizon)</strong> — Software Development Intern<br>
+  <code>Oct 2023 – Apr 2024</code> · Shanghai, China
+</p>
+
+## Education
+
+<p>
+  <img align="left" src="assets/logos/nus.png" alt="National University of Singapore" width="52" height="42">
+  <strong>National University of Singapore</strong><br>
+  Master's in Software Engineering · <code>Jun 2026 – Oct 2027</code> · Singapore
+</p>
+
+<p>
+  <img align="left" src="assets/logos/uestc.png" alt="University of Electronic Science and Technology of China" width="52" height="42">
+  <strong>University of Electronic Science and Technology of China</strong><br>
+  Bachelor's in Software Engineering · <code>Sep 2021 – Jul 2025</code> · Chengdu, China
+</p>
 
 ## Projects
 
